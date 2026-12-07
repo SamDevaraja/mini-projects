@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WeatherPro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <header class="app-header">
+            <h1 class="app-title">Weather<span>Pro</span></h1>
+            <p id="dateTime" class="app-time"></p>
+        </header>
+        <section class="search">
+            <input type="text" id="cityInput" placeholder="Search city" autocomplete="off">
+            <button onclick="getWeatherByCity()">Search</button>
+        </section>
+        <section class="weather-box" id="weatherBox">
+            <h2 id="city"></h2>
+            <div class="main-weather">
+                <img id="icon" alt="Weather icon">
+                <h3 id="temp"></h3>
+            </div>
+            <p id="desc"></p>
+            <div class="details">
+                <div class="detail-item">
+                    <span class="label">Humidity</span>
+                    <span id="humidityText"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Wind</span>
+                    <span id="windText"></span>
+                </div>
+            </div>
+            <div class="forecast" id="forecast"></div>
+        </section>
+        <p class="error" id="error"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
